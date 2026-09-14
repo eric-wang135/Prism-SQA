@@ -17,7 +17,7 @@ Prism-SQA decomposes each input into:
 - **Five contaminant-specific components**  
   `PLI`, `LFN`, `ECG`, `SPK`, `HFN`
 
-The network architecture is based on a **U-Net + BiLSTM** hybrid, enforcing both local waveform sensitivity and long-range temporal modeling.
+The network architecture is based on a U-Net + BiLSTM hybrid, enforcing both local waveform sensitivity and long-range temporal modeling.
 
 ### 🧪 **2. Contaminant Fingerprint Verifier (CFV)**
 Each separated component is validated using physiologically grounded cues:
@@ -30,15 +30,8 @@ CFV removes spurious or physiologically implausible artifacts before quality est
 ### ⚙️ **3. Adaptable Quality Index Computation**
 Quality indices are computed **after component verification**, enabling:
 - Redefinition of quality metrics without retraining
-- Application-specific customization (e.g., excluding LFN when clinically acceptable)
+- Application-specific customization
 - Consistent and transparent quality evidence
-
-### 📊 **4. Strong, Clinically Aligned Performance**
-Prism-SQA is validated on:
-- **Continuous score estimation** (Ninapro subsets DB2, DB3, DB4)
-- **Binary classification** (clinical SQI dataset for dysphagia assessment)
-
-Prism-SQA matches or outperforms state-of-the-art black-box models while providing transparent, component-level interpretability.
 
 ---
 
